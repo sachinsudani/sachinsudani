@@ -164,6 +164,15 @@ a {
   .proj-metrics-responsive {
     grid-template-columns: 1fr !important;
   }
+
+  .hero-facts {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero-facts > div {
+    min-width: 0 !important;
+  }
 }
 
 /* ─── SCROLL REVEAL ─── */
@@ -186,4 +195,32 @@ a {
 }
 .reveal-delay-3 {
   transition-delay: 0.3s;
+}
+
+/* ─── CURSOR SPOTLIGHT (fed by SpotlightTracker) ─── */
+.spot {
+  position: relative;
+  isolation: isolate;
+}
+.spot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    color-mix(in srgb, var(--accent) 14%, transparent),
+    color-mix(in srgb, var(--accent-2) 6%, transparent) 40%,
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  z-index: 2;
+}
+.spot:hover::after {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .spot::after { display: none; }
 }

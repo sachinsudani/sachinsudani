@@ -26,13 +26,15 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Sachin Sudani — Full Stack Developer & AI Engineer",
   description:
-    "Full Stack Developer & AI Engineer with 4+ years building production Node.js, TypeScript & AWS systems. 3+ years deep in LLMs, RAG, AI agents, and voice AI.",
+    "Full Stack Developer & AI Engineer with 4+ years building production Node.js, TypeScript & AWS systems. Built and runs Xenett Brain, a production AI agent for accounting firms.",
   keywords: [
     "Full Stack Developer",
     "AI Engineer",
     "LLM",
     "RAG",
     "AI Agents",
+    "NestJS",
+    "MCP",
     "Node.js",
     "TypeScript",
     "React",
@@ -45,7 +47,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Sachin Sudani — Full Stack Developer & AI Engineer",
     description:
-      "Full Stack Developer & AI Engineer with 4+ years building production Node.js, TypeScript & AWS systems. 3+ years deep in LLMs, RAG, AI agents, and voice AI.",
+      "Full Stack Developer & AI Engineer with 4+ years building production Node.js, TypeScript & AWS systems. Built and runs Xenett Brain, a production AI agent for accounting firms.",
     url: "https://sachinsudani.vercel.app",
     siteName: "Sachin Sudani",
     type: "website",
@@ -54,7 +56,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Sachin Sudani — Full Stack Developer & AI Engineer",
     description:
-      "Full Stack Developer & AI Engineer with 4+ years building production Node.js, TypeScript & AWS systems. 3+ years deep in LLMs, RAG, AI agents, and voice AI.",
+      "Full Stack Developer & AI Engineer with 4+ years building production Node.js, TypeScript & AWS systems. Built and runs Xenett Brain, a production AI agent for accounting firms.",
     creator: "@sachinsudani",
   },
   metadataBase: new URL("https://sachinsudani.vercel.app"),

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sachin Sudani Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<!--
+  Source for public/Sachin-Sudani-Resume.pdf. Render (A4, no header/footer):
+  "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless --no-pdf-header-footer --print-to-pdf="public\Sachin-Sudani-Resume.pdf" "resume\resume.html"
+  Rule: never publish employer-confidential details (customer sizes, infra counts, past security gaps).
+-->
+<style>
+  @page { size: A4; margin: 13mm 16mm 12mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Source Sans 3", "Source Sans Pro", Arial, sans-serif; font-size: 10.4pt; line-height: 1.32; color: #111; }
+  b, strong { font-weight: 700; }
+  h1 { font-size: 23pt; font-weight: 700; letter-spacing: -0.01em; display: inline; }
+  .headline { font-size: 13pt; margin-left: 6px; }
+  .contact { display: grid; grid-template-columns: 1fr 1fr; row-gap: 5px; margin: 9px 0 12px; font-size: 10.2pt; }
+  .contact div { display: flex; align-items: center; gap: 9px; }
+  .contact svg { width: 13px; height: 13px; flex: none; }
+  .contact a { color: inherit; text-decoration: none; }
+  h2 { font-size: 11.2pt; font-weight: 700; text-align: center; letter-spacing: 0.02em; border-top: 1.4px solid #111; border-bottom: 1.4px solid #111; padding: 3px 0 4px; margin: 12px 0 7px; break-after: avoid; }
+  p { margin: 0; }
+  .row { display: flex; justify-content: space-between; gap: 12px; font-weight: 700; margin-top: 7px; break-after: avoid; }
+  .row span:last-child { font-weight: 400; white-space: nowrap; }
+  .row.dates span:last-child { font-weight: 700; }
+  ul { list-style: none; margin: 4px 0 0; }
+  li { position: relative; padding-left: 11px; margin-bottom: 4px; break-inside: avoid; }
+  li::before { content: "•"; position: absolute; left: 0; top: 0; font-weight: 700; }
+  .skills p { margin-bottom: 1.5px; }
+  .proj { margin-top: 7px; break-inside: avoid; }
+  .proj-title { break-after: avoid; }
+  .page-break { break-before: page; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Sachin Sudani</h1><span class="headline">Software Developer (Mid-Senior Full Stack &amp; AI)</span>
+  <div class="contact">
+    <div><svg viewBox="0 0 24 24"><path fill="#111" d="M2 5h20v14H2zM4 7v.5l8 5 8-5V7l-8 5z"/></svg><a href="mailto:sachin.sudani@protonmail.com">sachin.sudani@protonmail.com</a></div>
+    <div><svg viewBox="0 0 24 24"><path fill="#111" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Ahmedabad, India</div>
+    <div><svg viewBox="0 0 24 24"><path fill="#111" d="M3 3h18v18H3zm4 7v8h2.5v-8zm1.25-4a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8zM11 10v8h2.5v-4.2c0-1.1.6-1.8 1.5-1.8s1.3.7 1.3 1.8V18H19v-4.9c0-2.3-1.3-3.3-3-3.3a2.8 2.8 0 0 0-2.5 1.3V10z"/></svg><a href="https://www.linkedin.com/in/sachinsudani">linkedin.com/in/sachinsudani</a></div>
+    <div><svg viewBox="0 0 24 24"><path fill="#111" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg><a href="https://github.com/sachinsudani">github.com/sachinsudani</a></div>
+    <div><svg viewBox="0 0 24 24"><path fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg><a href="https://sachinsudani.vercel.app">sachinsudani.vercel.app</a></div>
+  </div>
+</header>
+
+<h2>Profile</h2>
+<p><b>Full Stack Developer &amp; AI Engineer</b> with 4+ years of experience building <b>backend systems</b> and <b>AI-integrated applications</b>. Built and shipped <b>Xenett Brain</b>, a production <b>AI agent</b> that reads and writes QuickBooks &amp; Xero books for accounting firms, from first commit to production in <b>6 weeks</b>. Hands-on with <b>LLMs</b>, <b>tool calling</b>, <b>RAG pipelines</b>, <b>vector databases</b>, <b>MCP</b>, <b>Redis/BullMQ</b>, <b>AWS</b> and <b>asynchronous, event-driven systems</b>.</p>
+
+<h2>Skills</h2>
+<div class="skills">
+  <p><b>Programming Languages</b> — TypeScript | JavaScript | Python (Learning)</p>
+  <p><b>Frontend</b> — React.js | Next.js | Angular | React Native (Expo) | Tailwind CSS</p>
+  <p><b>Backend &amp; Architecture</b> — Node.js | Express.js | NestJS | RESTful APIs | Microservices | Asynchronous Programming | WebSockets | SSE | Authentication &amp; RBAC</p>
+  <p><b>Databases &amp; Caching</b> — MongoDB | PostgreSQL | PostGIS | Neo4j | Redis | DynamoDB</p>
+  <p><b>AI Engineering</b> — Anthropic API | Vercel AI SDK | OpenAI API | LLMs | AI Agents | Tool Calling | MCP | RAG | Embeddings | Pinecone | Prompt Engineering | LangChain</p>
+  <p><b>Cloud &amp; DevOps</b> — AWS (Lambda, SQS, EventBridge, S3, SES, Systems Manager, ECR, ECS Fargate) | Docker | CI/CD</p>
+  <p><b>Engineering Practices</b> — Git | API Design | Testing (Jest) | Zod | Mongoose | Prisma | Event-Driven Architecture</p>
+</div>
+
+<h2>Professional Experience</h2>
+<div class="row"><span>Xenett - Software Developer (Mid-Senior Full Stack &amp; AI)</span><span>Jun 2024 - Present | Ahmedabad, India</span></div>
+<ul>
+  <li><b>Owned the backend and AI layer end-to-end for Xenett Brain</b> (see Projects), an in-product AI agent for bookkeepers: first commit to production in <b>6 weeks</b>, <b>70+ tools</b> over QuickBooks &amp; Xero books, every ledger write gated on <b>user approval</b>.</li>
+  <li><b>Kept improving Brain release after release</b>: bulk updates to entries already in the books, editing any field of a posted entry, unlinking invoices from payments, reusable firm &amp; client skills, and question cards that ask the user instead of guessing; contributed to the Angular UI using AI-assisted coding.</li>
+  <li><b>Architected a real-time email synchronization pipeline</b> for Outlook and Gmail using a 6-Lambda serverless architecture, SQS FIFO, Pub/Sub, and hand-built HMAC/OIDC verification, achieving <b>zero mail loss in production</b>.</li>
+  <li><b>Stabilized the E2E suite and CI</b>: root-caused OOM crashes and race conditions to reach <b>100% green</b>, gated deploys on tests, and cut test time <b>~57%</b> with Jest sharding.</li>
+  <li><b>Led secrets &amp; IAM hardening</b> across backend services and serverless functions, centralizing runtime configuration in <b>AWS SSM Parameter Store</b> and moving services to <b>least-privilege</b> execution roles; built a firm-wide trial balance report whose QuickBooks/Xero balances <b>reconcile to the penny</b>.</li>
+  <li><b>Promoted AI-assisted development</b> across the team through custom agents, instruction sets, and knowledge-sharing sessions.</li>
+</ul>
+
+<div class="row"><span>BK Softech - Backend Engineer</span><span>Sep 2022 - May 2024 | Jamnagar, India</span></div>
+<ul>
+  <li>Built and maintained <b>production REST APIs</b> using Node.js, Express.js, and Neo4j, including the API behind <b>The Patidars</b>, a community platform targeting <b>1M+ users</b> worldwide.</li>
+  <li><b>Optimized Cypher queries and graph relationships</b> to improve response times and reliability across data-intensive endpoints.</li>
+  <li>Integrated <b>notifications, real-time messaging &amp; logging</b> (OneSignal, Pusher, Slack) and delivered features for <b>live client projects</b> with validation and reliable error handling.</li>
+</ul>
+
+<h2 class="page-break">Projects</h2>
+<div class="proj">
+  <p class="proj-title"><b>Xenett Brain — AI Agent for Accounting Firms (in production)</b> | NestJS, TypeScript, Claude, Vercel AI SDK, BullMQ, Redis, MongoDB, MCP, AWS ECS</p>
+  <ul>
+    <li><b>One image, two modes</b>: a stateless API streams agent runs over <b>SSE</b> while <b>BullMQ workers</b> run the tool-calling loop on ECS Fargate, with tenant guards on every request.</li>
+    <li><b>70+ typed, tenant-scoped tools</b> that read and write QuickBooks &amp; Xero; every write needs explicit <b>user approval</b> and passes duplicate checks before posting.</li>
+    <li>Turns uploaded <b>statements, bills and receipts</b> into draft entries, with reusable firm &amp; client <b>skills</b> and an <b>MCP endpoint</b> for external AI clients; backed by <b>3,000+ unit tests</b>.</li>
+  </ul>
+</div>
+<div class="proj">
+  <p class="proj-title"><b>Moniflo — Multi-Tenant Deal &amp; Payment Management Platform</b> | Node.js, TypeScript, MongoDB, AWS, Stripe, PayPal, NMI, Whop, Deposyt</p>
+  <ul>
+    <li><b>Solely owned backend development</b> across multiple microservices, supporting multi-tenant firms, clients, deals, installments, payments, and refunds.</li>
+    <li>Integrated <b>HubSpot, GoHighLevel, and Close.com webhooks</b> to synchronize deal data from external CRM platforms into Moniflo.</li>
+    <li>Implemented <b>automated installment-based charging</b> across multiple payment providers, enabling payments to be collected when installments become due.</li>
+    <li>Built billing services and a separate <b>client portal backend</b>, integrating Stripe, PayPal, NMI, Whop, and Deposyt.</li>
+  </ul>
+</div>
+<div class="proj">
+  <p class="proj-title"><b>The Patidars — Community &amp; Business Networking Platform</b> | Node.js, TypeScript, Neo4j, Zod, PM2</p>
+  <ul>
+    <li>Developed backend business features for a community platform targeting <b>1M+ Patidar users worldwide</b>.</li>
+    <li>Built <b>business feeds and business posting</b>, plus <b>user-generated questions and discussions</b> for community engagement.</li>
+    <li>Designed <b>graph data models</b> and APIs using Node.js, TypeScript, Neo4j, and Zod, with PM2 for process management.</li>
+  </ul>
+</div>
+<div class="proj">
+  <p class="proj-title"><b>EduForge AI — AI-Powered Course Q&amp;A Platform</b> | Next.js, NestJS, MongoDB, Redis, OpenAI, Pinecone</p>
+  <ul>
+    <li><b>Solely designed and built</b> a full-stack RAG system that answers questions about course videos with source video and timestamp citations.</li>
+    <li>Built an asynchronous ingestion pipeline using <b>Bull/Redis workers</b>, generating OpenAI embeddings and indexing them in Pinecone for semantic search.</li>
+    <li>Implemented the Q&amp;A pipeline without LangChain: <b>embedding → vector search → GPT-4o-mini</b>, with role-based dashboards.</li>
+  </ul>
+</div>
+
+<h2>Certifications &amp; Training</h2>
+<div class="row dates"><span>Generative AI With JavaScript <span style="font-weight:400">(ChaiCode)</span></span><span>Aug 2025 - Sep 2025</span></div>
+<div class="row dates"><span>AWS Foundation Services &amp; Generative AI Boot Camp <span style="font-weight:400">(GTU Centre)</span></span><span>Jul 2025 - Sep 2025</span></div>
+<div class="row dates"><span>100 Days Of Code - Web Development Bootcamp <span style="font-weight:400">(Udemy)</span></span><span>Mar 2022 - Apr 2022</span></div>
+
+<h2>Education</h2>
+<div class="row dates"><span>Bachelor of Computer Applications (BCA) <span style="font-weight:400">Smt. CZMG BCA College - Jamnagar</span></span><span>Jun 2019 - Apr 2022</span></div>
+
+</body>
+</html>

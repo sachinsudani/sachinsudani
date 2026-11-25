@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { CountUp, CursorGlow } from "./Interactive";
 
 const ease = [0.4, 0, 0.2, 1] as const;
 
@@ -55,6 +56,8 @@ export default function HeroSection() {
           zIndex: 0,
         }}
       />
+
+      <CursorGlow />
 
       {/* Ambient orbs */}
       <motion.div
@@ -190,14 +193,14 @@ export default function HeroSection() {
               margin: "0 auto 28px",
             }}
           >
-            Full stack developer shipping production Node.js, TypeScript &amp; AWS —
-            plus LLM-powered features, AI agents, and voice systems. Currently
-            Mid-Senior Full Stack Developer at Xenett.
+            Full stack &amp; AI engineer at Xenett. I built and ship Xenett Brain,
+            a production AI agent for accounting firms.
           </motion.p>
 
           {/* Quick facts — the 8-second recruiter scan */}
           <motion.div
             variants={fadeUp}
+            className="hero-facts"
             style={{
               display: "flex",
               justifyContent: "center",
@@ -208,12 +211,13 @@ export default function HeroSection() {
           >
             {[
               { val: "4+", label: "Years Experience" },
-              { val: "10+", label: "Features Architected" },
+              { val: "6 wks", label: "AI Agent to Prod" },
               { val: "AWS", label: "Cloud Practitioner" },
               { val: "Ahmedabad, IN", label: "Remote-friendly" },
             ].map((f) => (
               <div
                 key={f.label}
+                className="spot"
                 style={{
                   display: "flex",
                   flexDirection: "column",
@@ -234,7 +238,7 @@ export default function HeroSection() {
                     letterSpacing: "-0.02em",
                   }}
                 >
-                  {f.val}
+                  <CountUp value={f.val} />
                 </span>
                 <span
                   style={{

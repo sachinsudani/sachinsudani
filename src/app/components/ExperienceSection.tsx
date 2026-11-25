@@ -1,23 +1,23 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { useRef } from "react";
+import { ScrollLine } from "./Interactive";
 
 const ease = [0.4, 0, 0.2, 1] as const;
 
 const EXPERIENCE = [
   {
-    role: "Mid-Senior Full Stack Developer",
+    role: "Software Developer (Mid-Senior Full Stack & AI)",
     company: "Xenett",
     period: "2024 — Present",
     desc: "Practice management software for accounting workflow automation.",
     highlights: [
-      "Architected real-time email sync for Outlook & Gmail — 6-Lambda serverless pipeline (SQS, Pub/Sub) with hand-built HMAC/OIDC security, zero mail lost in production",
-      "Stabilized an unrunnable E2E test suite — from OOM crashes and hundreds of flaky failures to 100% green, with zero production code changes",
-      "Gated every deploy on unit + E2E tests in CI/CD and cut the test stage ~57% (10.5 → 4.5 min) with parallel steps and Jest sharding",
-      "Built Google & Microsoft OAuth using AI — only team member shipping full features with AI",
-      "Delivered 3 critical CRM integrations within a single week",
-      "Designed Inter Company, Entries Checklist & Trend, and Clearing Account features end-to-end",
-      "Diagnosed and fixed production memory leak, payroll, and P&L/BS SDK→REST migration issues",
+      "Built **Xenett Brain**, an in-product AI agent for bookkeepers: first commit to production in **6 weeks**, **70+ tools** over QuickBooks & Xero books, and every write gated on user approval",
+      "Architected real-time email sync for Outlook & Gmail: a serverless pipeline (Lambda, SQS FIFO, Pub/Sub) with hand-built HMAC/OIDC verification and **zero mail lost** in production",
+      "Led secrets & IAM hardening on AWS: centralized secrets in **SSM Parameter Store** and moved services to **least-privilege** execution roles",
+      "Keep improving Brain on a release-every-few-weeks cadence: **bulk updates** to entries already in the books, **edit any field** of a posted entry, **unlink payments**, reusable **firm & client skills**, and question cards that ask instead of guessing",
+      "Also: a firm-wide trial balance report that reconciles **to the penny**, Google & Microsoft OAuth, CRM integrations, and core accounting features",
     ],
   },
   {
@@ -26,14 +26,17 @@ const EXPERIENCE = [
     period: "2022 — 2024",
     desc: "IT services & software development company.",
     highlights: [
-      "Built production backend services with modular architecture and performance tuning",
-      "Shipped features using REST API best practices for live client projects",
-      "Led development of dynamic business feeds for enterprise clients",
+      "Built the REST API behind **The Patidars**, a global community app serving **1M+ users**, on Node.js and **Neo4j**",
+      "Designed **graph data models** and optimized **Cypher queries** for the Business & People modules, speeding up data-heavy endpoints",
+      "Integrated **notifications, real-time messaging & logging** (OneSignal, Pusher, Slack) and kept high-traffic endpoints stable",
+      "Shipped features for **live client projects**, including dynamic business feeds, with validation and error-handling best practices",
+      "Finished the **100 Days of Code** challenge in **50 days**",
     ],
   },
 ];
 
 export default function ExperienceSection() {
+  const timelineRef = useRef<HTMLDivElement>(null);
   return (
     <section id="experience" style={{ padding: "120px 0" }}>
       <div style={{ maxWidth: "var(--max-width)", margin: "0 auto", padding: "0 40px" }}>
@@ -81,21 +84,9 @@ export default function ExperienceSection() {
           </div>
 
           {/* Right — timeline */}
-          <div style={{ position: "relative" }}>
-            {/* Vertical gradient line */}
-            <div
-              aria-hidden
-              style={{
-                position: "absolute",
-                left: "5px",
-                top: "10px",
-                bottom: "10px",
-                width: "2px",
-                borderRadius: "2px",
-                background:
-                  "linear-gradient(180deg, var(--accent) 0%, var(--accent-2) 55%, transparent 100%)",
-              }}
-            />
+          <div ref={timelineRef} style={{ position: "relative" }}>
+            {/* Timeline line fills as you scroll */}
+            <ScrollLine targetRef={timelineRef} />
             {EXPERIENCE.map((exp, i) => (
               <motion.div
                 key={exp.company}
@@ -197,7 +188,15 @@ export default function ExperienceSection() {
                           display: "block",
                         }}
                       />
-                      {hl}
+                      {hl.split("**").map((part, j) =>
+                        j % 2 ? (
+                          <strong key={j} style={{ color: "var(--text)", fontWeight: 600 }}>
+                            {part}
+                          </strong>
+                        ) : (
+                          part
+                        ),
+                      )}
                     </motion.div>
                   ))}
                 </motion.div>

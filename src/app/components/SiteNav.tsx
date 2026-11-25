@@ -3,10 +3,12 @@
 import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import { useTheme } from "../context/ThemeContext";
+import { useActiveSection } from "./Interactive";
 
 export default function SiteNav() {
   const { theme, toggleTheme } = useTheme();
   const [scrolled, setScrolled] = useState(false);
+  const active = useActiveSection(["experience", "projects", "work", "about", "contact"]);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -77,12 +79,27 @@ export default function SiteNav() {
               { label: "About", href: "#about" },
               { label: "Resume", href: "/Sachin-Sudani-Resume.pdf" },
             ].map(({ label, href }) => (
-              <li key={href}>
+              <li key={href} style={{ position: "relative" }}>
+                {active && href === `#${active}` && (
+                  <motion.span
+                    layoutId="nav-pill"
+                    transition={{ type: "spring", stiffness: 380, damping: 30 }}
+                    style={{
+                      position: "absolute",
+                      inset: "-6px -12px",
+                      borderRadius: "999px",
+                      background: "var(--accent-light)",
+                      border: "1px solid color-mix(in srgb, var(--accent) 30%, transparent)",
+                      zIndex: -1,
+                    }}
+                  />
+                )}
                 <a
                   href={href}
                   style={{
+                    position: "relative",
                     fontSize: "13px",
-                    color: "var(--text-secondary)",
+                    color: href === `#${active}` ? "var(--accent)" : "var(--text-secondary)",
                     textDecoration: "none",
                     fontWeight: 500,
                     letterSpacing: "0.01em",
@@ -92,7 +109,7 @@ export default function SiteNav() {
                   }
                   onMouseLeave={(e) =>
                     ((e.target as HTMLElement).style.color =
-                      "var(--text-secondary)")
+                      href === `#${active}` ? "var(--accent)" : "var(--text-secondary)")
                   }
                 >
                   {label}

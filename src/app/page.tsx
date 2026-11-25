@@ -6,6 +6,7 @@ import ProjectsSection from "./components/ProjectsSection";
 import SiteFooter from "./components/SiteFooter";
 import SiteNav from "./components/SiteNav";
 import WhatIDo from "./components/WhatIDo";
+import { ScrollProgress, SpotlightTracker } from "./components/Interactive";
 
 function Divider() {
   return (
@@ -24,6 +25,8 @@ function Divider() {
 export default function Home() {
   return (
     <>
+      <ScrollProgress />
+      <SpotlightTracker />
       <SiteNav />
       <main>
         <HeroSection />

@@ -5,9 +5,10 @@ import { motion } from "framer-motion";
 const ease = [0.4, 0, 0.2, 1] as const;
 
 const TECH = [
-  "Node.js", "Express", "TypeScript", "React", "Next.js",
-  "MongoDB", "PostgreSQL", "Docker", "AWS", "GraphQL", "REST APIs", "Jest", "CI/CD",
-  "LLM / RAG", "Embeddings", "AI Agents", "Voice AI", "Prompt Engineering",
+  "Node.js", "NestJS", "Express", "TypeScript", "React", "Next.js", "React Native",
+  "MongoDB", "PostgreSQL", "PostGIS", "Prisma", "Redis & BullMQ", "Docker", "AWS",
+  "REST APIs", "Jest", "CI/CD",
+  "AI Agents", "Tool Calling", "Claude & AI SDK", "MCP", "LLM / RAG", "Prompt Engineering",
 ];
 
 const CREDS = ["AWS Summit 2025", "AWS Cloud Practitioner"];
@@ -77,8 +78,10 @@ export default function AboutSection() {
               <strong style={{ color: "var(--text)", fontWeight: 600 }}>AI engineer</strong>{" "}
               who builds production systems that scale. At{" "}
               <strong style={{ color: "var(--text)", fontWeight: 600 }}>Xenett</strong>, I lead
-              backend development — architecting microservices, building complex integrations,
-              and shipping AI-powered features that solve real accounting problems.
+              backend development. I built{" "}
+              <strong style={{ color: "var(--text)", fontWeight: 600 }}>Xenett Brain</strong>, an AI
+              agent that reads and writes QuickBooks &amp; Xero books with an approval on every write,
+              and took it from first commit to production in six weeks.
             </p>
             <p
               style={{
@@ -88,9 +91,10 @@ export default function AboutSection() {
                 maxWidth: "580px",
               }}
             >
-              Beyond the backend, I build with LLMs — RAG pipelines, AI agents, voice systems,
-              and prompt engineering. I use AI aggressively in my own workflow too: I&apos;m the
-              only engineer on my team shipping full features end-to-end with AI tooling.
+              I also architected real-time email sync, hardened secrets and IAM on AWS, and keep shipping
+              new Brain capabilities every release. Outside work I&apos;m co-founding{" "}
+              <strong style={{ color: "var(--text)", fontWeight: 600 }}>KaarigarConnect</strong>, a
+              map-based marketplace for tradespeople, and I ship most of my work with AI coding agents.
             </p>
 
             {/* Tech chips — staggered */}

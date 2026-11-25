@@ -44,7 +44,7 @@ const CARDS = [
       </svg>
     ),
     title: "AI & LLM Engineering",
-    desc: "Building RAG pipelines, AI agents, voice systems, and LLM-powered features. Prompt engineering and token-efficient development with GPT, Claude, and open-source models.",
+    desc: "Shipping production AI agents: tool-calling loops, approval-gated writes, document extraction, MCP servers, and per-tenant cost metering, plus RAG and prompt engineering with Claude and GPT.",
   },
 ];
 
@@ -128,6 +128,7 @@ export default function WhatIDo() {
 function WIDCard({ card, index }: { card: (typeof CARDS)[0]; index: number }) {
   return (
     <motion.div
+      className="spot"
       custom={index}
       variants={cardVariants}
       initial="hidden"

@@ -3,25 +3,53 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { forwardRef, useRef } from "react";
+import { CountUp } from "./Interactive";
 
 const ease = [0.4, 0, 0.2, 1] as const;
 
 const PROJECTS = [
   {
-    num: "01 — Enterprise SaaS",
-    title: "Xenett",
-    desc: "Practice management platform automating accounting workflows. I lead backend — real-time email sync for Outlook & Gmail, CRM integrations, and inter-company accounting features.",
+    num: "01 — AI Agent in Production",
+    title: "Xenett Brain",
+    desc: "An AI assistant built into Xenett. Bookkeepers press Ctrl+I on any page to ask about a client's books, drop in statements and bills to turn them into draft entries, and post to QuickBooks or Xero, but only after they approve each write. I took it from first commit to production in 6 weeks and run its releases.",
     metrics: [
-      { val: "10+", label: "Features Architected" },
-      { val: "Real-time", label: "Email Sync (2 Providers)" },
-      { val: "AI-First", label: "Only AI Developer" },
+      { val: "70+", label: "Agent Tools" },
+      { val: "100%", label: "Writes Approval-Gated" },
+      { val: "3,000+", label: "Unit Tests" },
     ],
-    tech: ["Node.js", "TypeScript", "MongoDB", "AWS Lambda", "SQS", "GCP Pub/Sub", "Microservices"],
+    tech: ["NestJS", "TypeScript", "Claude", "Vercel AI SDK", "BullMQ", "Redis", "MongoDB", "MCP", "ECS Fargate"],
+    link: { href: "https://www.xenett.com", label: "Part of Xenett" },
+    image: "/projects/xenett-brain.png",
+  },
+  {
+    num: "02 — Enterprise SaaS",
+    title: "Xenett",
+    desc: "Practice management platform automating accounting workflows. I lead backend: real-time email sync for Outlook & Gmail, a firm-wide trial balance report, secrets & IAM hardening on AWS, and a serverless zip-download API.",
+    metrics: [
+      { val: "Real-time", label: "Email Sync (2 Providers)" },
+      { val: "Zero", label: "Mail Lost in Prod" },
+      { val: "~80%", label: "Faster File Delivery" },
+    ],
+    tech: ["Node.js", "TypeScript", "MongoDB", "AWS Lambda", "SQS", "GCP Pub/Sub", "SSM", "Archiver"],
     link: { href: "https://www.xenett.com", label: "Visit Xenett" },
     image: "/projects/xenett.png",
   },
   {
-    num: "02 — Cloud Accounting",
+    num: "03 — Co-founder · In Development",
+    title: "KaarigarConnect",
+    desc: "A map-based, on-demand dispatch marketplace for verified tradespeople (karigars) in India, launching in Ahmedabad. As co-founder I own every technical decision: a NestJS API, Prisma + PostgreSQL/PostGIS, an Expo mobile app in English, Gujarati and Hindi, and a typed API client generated from OpenAPI.",
+    metrics: [
+      { val: "Co-founder", label: "Tech Owner" },
+      { val: "PostGIS", label: "Geo Dispatch" },
+      { val: "EN·GU·HI", label: "Mobile App" },
+    ],
+    tech: ["NestJS", "Prisma", "PostgreSQL", "PostGIS", "Expo", "React Native", "TanStack Query", "pnpm monorepo"],
+    link: null,
+    chromeLabel: "kaarigarconnect · launching 2027",
+    image: "/projects/kaarigarconnect.png",
+  },
+  {
+    num: "04 — Cloud Accounting",
     title: "Moniflo",
     desc: "Cloud-based accounting for small businesses. I managed production deployment, full sprint delivery, and implemented Stripe payment integrations on Docker-based infrastructure.",
     metrics: [
@@ -34,7 +62,7 @@ const PROJECTS = [
     image: "/projects/moniflo.png",
   },
   {
-    num: "03 — Community Platform",
+    num: "05 — Community Platform",
     title: "The Patidars",
     desc: "The world's first and largest online platform for the Patidar community — featuring real-time messaging, graph-based relationships, and push notifications at scale.",
     metrics: [
@@ -46,7 +74,7 @@ const PROJECTS = [
     image: "/projects/the-patidars.png",
   },
   {
-    num: "04 — Client Project",
+    num: "06 — Client Project",
     title: "JDPR & Co. LLP",
     desc: "End-to-end website for a chartered accountancy firm — built solo from design to deployment. Optimized for SEO, performance, and conversion with a clean editorial aesthetic.",
     metrics: [
@@ -59,7 +87,7 @@ const PROJECTS = [
     image: "/projects/jdpr.png",
   },
   {
-    num: "05 — Full Stack",
+    num: "07 — Full Stack",
     title: "E-commerce Platform",
     desc: "A responsive e-commerce application with product browsing, cart management, and Stripe-powered checkout — built end-to-end with Node.js and MongoDB.",
     metrics: [
@@ -170,7 +198,7 @@ function ProjectCard({
       whileInView={{ opacity: 1, x: 0 }}
       viewport={{ once: true, margin: "-60px" }}
       transition={{ duration: 0.65, ease, delay: index * 0.04 }}
-      className="proj-card-responsive"
+      className="proj-card-responsive spot"
       style={{
         display: "grid",
         gridTemplateColumns: even ? "1fr 1.1fr" : "1.1fr 1fr",
@@ -187,6 +215,15 @@ function ProjectCard({
         el.style.borderColor = "var(--border-hover)";
         const img = imgRef.current?.querySelector("img") as HTMLImageElement;
         if (img) img.style.transform = "scale(1.04)";
+      }}
+      onMouseMove={(e) => {
+        const box = imgRef.current;
+        const img = box?.querySelector("img") as HTMLImageElement | null;
+        if (!box || !img) return;
+        const r = box.getBoundingClientRect();
+        const dx = (e.clientX - r.left) / r.width - 0.5;
+        const dy = (e.clientY - r.top) / r.height - 0.5;
+        img.style.transform = `scale(1.08) translate(${(-dx * 16).toFixed(1)}px, ${(-dy * 12).toFixed(1)}px)`;
       }}
       onMouseLeave={(e) => {
         const el = e.currentTarget as HTMLElement;
@@ -213,9 +250,11 @@ function ProjectCard({
 
 const ProjectImage = forwardRef<HTMLDivElement, { proj: (typeof PROJECTS)[0] }>(
   function ProjectImage({ proj }, ref) {
-    const url = proj.link
-      ? new URL(proj.link.href).hostname
-      : `${proj.title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.dev`;
+    const url = proj.chromeLabel
+      ? proj.chromeLabel
+      : proj.link
+        ? new URL(proj.link.href).hostname
+        : `${proj.title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.dev`;
     return (
       <div
         ref={ref}
@@ -281,7 +320,7 @@ const ProjectImage = forwardRef<HTMLDivElement, { proj: (typeof PROJECTS)[0] }>(
             alt={proj.title}
             fill
             sizes="(max-width: 900px) 100vw, 55vw"
-            style={{ objectFit: "cover", transition: "transform 0.6s ease" }}
+            style={{ objectFit: "cover", transition: "transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1)" }}
           />
         </div>
       </div>
@@ -359,7 +398,7 @@ function ProjectBody({ proj }: { proj: (typeof PROJECTS)[0] }) {
                 letterSpacing: "-0.02em",
               }}
             >
-              {m.val}
+              <CountUp value={m.val} />
             </span>
             <span
               style={{
