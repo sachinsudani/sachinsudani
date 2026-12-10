@@ -92,9 +92,9 @@ export default function AboutSection() {
               }}
             >
               I also architected real-time email sync, hardened secrets and IAM on AWS, and keep shipping
-              new Brain capabilities every release. Outside work I&apos;m co-founding{" "}
-              <strong style={{ color: "var(--text)", fontWeight: 600 }}>KaarigarConnect</strong>, a
-              map-based marketplace for tradespeople, and I ship most of my work with AI coding agents.
+              new Brain capabilities every release. For a client I built{" "}
+              <strong style={{ color: "var(--text)", fontWeight: 600 }}>Tedavo</strong>, a map-based
+              marketplace for tradespeople, and I ship most of my work with AI coding agents.
             </p>
 
             {/* Tech chips — staggered */}

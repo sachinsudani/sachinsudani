@@ -35,18 +35,17 @@ const PROJECTS = [
     image: "/projects/xenett.png",
   },
   {
-    num: "03 — Co-founder · In Development",
-    title: "KaarigarConnect",
-    desc: "A map-based, on-demand dispatch marketplace for verified tradespeople (karigars) in India, launching in Ahmedabad. As co-founder I own every technical decision: a NestJS API, Prisma + PostgreSQL/PostGIS, an Expo mobile app in English, Gujarati and Hindi, and a typed API client generated from OpenAPI.",
+    num: "03 — Client Project",
+    title: "Tedavo",
+    desc: "A map-based, on-demand marketplace for verified tradespeople (karigars) in Ahmedabad, built end-to-end for a client: a NestJS API with WhatsApp-OTP sign-in, KYC, PostGIS discovery and a realtime booking lifecycle; an Expo mobile app and an Astro landing site in English, Gujarati and Hindi; and an Angular admin console.",
     metrics: [
-      { val: "Co-founder", label: "Tech Owner" },
-      { val: "PostGIS", label: "Geo Dispatch" },
-      { val: "EN·GU·HI", label: "Mobile App" },
+      { val: "4 Apps", label: "API · Mobile · Admin · Web" },
+      { val: "PostGIS", label: "Geo Discovery" },
+      { val: "EN·GU·HI", label: "3 Languages" },
     ],
-    tech: ["NestJS", "Prisma", "PostgreSQL", "PostGIS", "Expo", "React Native", "TanStack Query", "pnpm monorepo"],
-    link: null,
-    chromeLabel: "kaarigarconnect · launching 2027",
-    image: "/projects/kaarigarconnect.png",
+    tech: ["NestJS", "Prisma", "PostgreSQL", "PostGIS", "Expo", "React Native", "Angular", "Astro", "Cloudflare"],
+    link: { href: "https://tedavo.in", label: "Visit Tedavo" },
+    image: "/projects/tedavo.png",
   },
   {
     num: "04 — Cloud Accounting",
@@ -250,11 +249,9 @@ function ProjectCard({
 
 const ProjectImage = forwardRef<HTMLDivElement, { proj: (typeof PROJECTS)[0] }>(
   function ProjectImage({ proj }, ref) {
-    const url = proj.chromeLabel
-      ? proj.chromeLabel
-      : proj.link
-        ? new URL(proj.link.href).hostname
-        : `${proj.title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.dev`;
+    const url = proj.link
+      ? new URL(proj.link.href).hostname
+      : `${proj.title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.dev`;
     return (
       <div
         ref={ref}

@@ -36,7 +36,7 @@ const sachin = {
 
 - 🤖 Building **Xenett Brain** at [Xenett](https://www.xenett.com): an AI agent that reads and writes QuickBooks & Xero books for accounting firms, with every write approved by the user
 - 📬 Running real-time Outlook & Gmail email sync in production (Lambda, SQS FIFO, Pub/Sub) with zero mail lost
-- 🛠️ Co-founding **KaarigarConnect**, a map-based marketplace for verified tradespeople (NestJS, PostGIS, Expo)
+- 🛠️ Building [Tedavo](https://tedavo.in) for a client: a map-based marketplace for verified tradespeople (NestJS, PostGIS, Expo, Angular)
 - ✨ Open to **Senior Full Stack / AI Engineer** roles and collaborations
 
 ---
@@ -119,6 +119,7 @@ const sachin = {
 - [Xenett](https://www.xenett.com) — Enterprise SaaS + Xenett Brain AI agent
 - [Moniflo](https://en.moniflo.com) — Deal & Payment Management
 - [The Patidars](https://thepatidars.org) — Community Platform (1M+ users)
+- [Tedavo](https://tedavo.in) — Client Project (Marketplace)
 - [JDPR & Co. LLP](https://jdprllp.com) — Client Project
 
 </td>
@@ -133,7 +134,7 @@ const sachin = {
 
 [![Xenett Brain](https://img.shields.io/badge/Xenett_Brain-AI_Agent_in_Production-7c3aed?style=for-the-badge)](https://sachinsudani.vercel.app/#projects)
 [![Xenett](https://img.shields.io/badge/Xenett-Enterprise_SaaS-0369a1?style=for-the-badge)](https://www.xenett.com)
-[![KaarigarConnect](https://img.shields.io/badge/KaarigarConnect-Co--founder_·_In_Development-f97316?style=for-the-badge)](https://sachinsudani.vercel.app/#projects)
+[![Tedavo](https://img.shields.io/badge/Tedavo-Client_Project-f97316?style=for-the-badge)](https://tedavo.in)
 [![Moniflo](https://img.shields.io/badge/Moniflo-Deal_%26_Payments-38bdf8?style=for-the-badge)](https://en.moniflo.com)
 [![The Patidars](https://img.shields.io/badge/The_Patidars-Community_Platform-6366f1?style=for-the-badge)](https://thepatidars.org)
 [![JDPR](https://img.shields.io/badge/JDPR_&_Co._LLP-Client_Project-0ea5e9?style=for-the-badge)](https://jdprllp.com)
