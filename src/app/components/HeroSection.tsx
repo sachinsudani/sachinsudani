@@ -120,10 +120,12 @@ export default function HeroSection() {
             style={{ display: "flex", justifyContent: "center", marginBottom: "24px" }}
           >
             <span
+              className="hero-badge"
               style={{
                 display: "inline-flex",
                 alignItems: "center",
                 gap: "9px",
+                whiteSpace: "nowrap",
                 padding: "7px 16px",
                 borderRadius: "100px",
                 border: "1px solid var(--border)",
@@ -161,7 +163,7 @@ export default function HeroSection() {
               </span>
               Open to opportunities
               <span style={{ color: "var(--border-hover)" }}>·</span>
-              <span style={{ color: "var(--accent)" }}>Full Stack + AI</span>
+              <span style={{ color: "var(--accent)" }}>AI Engineer</span>
             </span>
           </motion.div>
 
@@ -179,7 +181,7 @@ export default function HeroSection() {
           >
             Sachin Sudani
             <br />
-            <span className="grad-text">builds systems that scale.</span>
+            <span className="grad-text">ships AI agents to production.</span>
           </motion.h1>
 
           {/* Description */}
@@ -189,12 +191,12 @@ export default function HeroSection() {
               fontSize: "17px",
               color: "var(--text-secondary)",
               lineHeight: 1.75,
-              maxWidth: "500px",
+              maxWidth: "640px",
               margin: "0 auto 28px",
             }}
           >
-            Full stack &amp; AI engineer at Xenett. I built and ship Xenett Brain,
-            a production AI agent for accounting firms.
+            I built Xenett Brain, an AI agent with 70+ tools that drafts accounting
+            entries and posts only after a person approves. Live since October 2026.
           </motion.p>
 
           {/* Quick facts — the 8-second recruiter scan */}
@@ -270,8 +272,7 @@ export default function HeroSection() {
           >
             <motion.a
               variants={btnItem}
-              href="/Sachin-Sudani-Resume.pdf"
-              download
+              href="#agent"
               whileHover={{ y: -2, boxShadow: "0 8px 24px color-mix(in srgb, var(--accent) 30%, transparent)" }}
               whileTap={{ scale: 0.97 }}
               style={{
@@ -289,6 +290,44 @@ export default function HeroSection() {
                 fontFamily: "var(--font-body)",
                 cursor: "pointer",
                 textDecoration: "none",
+              }}
+            >
+              <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden>
+                <path d="M7 4.5v15a1 1 0 001.5.86l12.5-7.5a1 1 0 000-1.72L8.5 3.64A1 1 0 007 4.5z" />
+              </svg>
+              Watch the agent run
+            </motion.a>
+
+            <motion.a
+              variants={btnItem}
+              href="/Sachin-Sudani-Resume.pdf"
+              download
+              whileTap={{ scale: 0.97 }}
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "8px",
+                padding: "13px 26px",
+                background: "transparent",
+                color: "var(--text)",
+                border: "1.5px solid var(--border)",
+                borderRadius: "10px",
+                fontSize: "14px",
+                fontWeight: 600,
+                fontFamily: "var(--font-body)",
+                cursor: "pointer",
+                textDecoration: "none",
+                transition: "border-color 0.25s, color 0.25s",
+              }}
+              onMouseEnter={(e) => {
+                const el = e.currentTarget as HTMLElement;
+                el.style.borderColor = "var(--accent)";
+                el.style.color = "var(--accent)";
+              }}
+              onMouseLeave={(e) => {
+                const el = e.currentTarget as HTMLElement;
+                el.style.borderColor = "var(--border)";
+                el.style.color = "var(--text)";
               }}
             >
               <svg width="15" height="15" fill="none" stroke="currentColor" viewBox="0 0 24 24">

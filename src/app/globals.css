@@ -173,6 +173,13 @@ a {
   .hero-facts > div {
     min-width: 0 !important;
   }
+
+  .hero-badge {
+    font-size: 9.5px !important;
+    letter-spacing: 0.06em !important;
+    gap: 7px !important;
+    padding: 7px 12px !important;
+  }
 }
 
 /* ─── SCROLL REVEAL ─── */
@@ -223,4 +230,45 @@ a {
 }
 @media (prefers-reduced-motion: reduce) {
   .spot::after { display: none; }
+}
+
+/* ─── AGENT DEMO ─── */
+@keyframes agent-spin { to { transform: rotate(360deg); } }
+@keyframes agent-caret { 50% { opacity: 0; } }
+.agent-spin {
+  width: 13px; height: 13px; border-radius: 50%; display: inline-block; flex-shrink: 0;
+  border: 2px solid rgba(147, 197, 253, 0.3); border-top-color: #60a5fa;
+  animation: agent-spin 0.7s linear infinite;
+}
+.agent-spin-light { border-color: color-mix(in srgb, var(--accent) 25%, transparent); border-top-color: var(--accent); }
+.agent-caret {
+  display: inline-block; width: 7px; height: 1.05em; margin-left: 2px; vertical-align: text-bottom;
+  background: var(--accent-2); animation: agent-caret 1s steps(1) infinite;
+}
+.agent-grid { display: grid; grid-template-columns: 1fr 1fr; }
+.agent-panel { height: 560px; overflow-y: auto; min-width: 0; }
+.agent-chat { border-right: 1px solid var(--border); }
+.agent-flow { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+.agent-flow-card { position: relative; }
+.agent-flow-arrow::before {
+  content: "\2192"; position: absolute; right: -11px; top: 50%; margin-top: -9px; z-index: 3;
+  font-family: var(--font-mono); font-size: 13px; line-height: 1; color: var(--accent);
+  background: var(--bg); border-radius: 50%; width: 10px; text-align: center;
+}
+@media (max-width: 900px) {
+  .agent-grid { grid-template-columns: 1fr; }
+  .agent-panel { height: auto; min-height: 300px; overflow: visible; }
+  .agent-chat { border-right: 0; border-bottom: 1px solid var(--border); }
+  .agent-flow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .agent-flow-arrow::before { display: none; }
+}
+@media (max-width: 540px) {
+  .agent-wrap { padding: 0 16px !important; }
+  .agent-tabs > button { flex: 1 1 100%; }
+  .agent-flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .agent-stats { gap: 14px !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .agent-spin { animation: none; }
+  .agent-caret { animation: none; }
 }

@@ -31,7 +31,6 @@ export const metadata: Metadata = {
     "Full Stack Developer",
     "AI Engineer",
     "LLM",
-    "RAG",
     "AI Agents",
     "NestJS",
     "MCP",
