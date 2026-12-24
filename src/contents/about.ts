@@ -28,7 +28,7 @@ export const skills: SkillCategory[] = [
             { name: "Docker & AWS", level: 85 },
             { name: "Git & GitHub", level: 95 },
             { name: "CI/CD Pipelines", level: 80 },
-            { name: "AI Tools & RAG", level: 85 },
+            { name: "AI Agents & Tools", level: 85 },
         ],
     },
 ];

@@ -10,7 +10,7 @@
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:sachin.sudani@protonmail.com)
 [![Resume](https://img.shields.io/badge/Resume-7c3aed?style=for-the-badge&logo=readdotcv&logoColor=white)](https://sachinsudani.vercel.app/Sachin-Sudani-Resume.pdf)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0369A1&center=true&vCenter=true&random=false&width=640&lines=Full+Stack+Developer+%26+AI+Engineer;Shipped+an+AI+Agent+to+Production+in+6+Weeks;Node.js+%7C+NestJS+%7C+TypeScript+%7C+AWS;Tool+Calling+%C2%B7+MCP+%C2%B7+RAG+%C2%B7+BullMQ" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0369A1&center=true&vCenter=true&random=false&width=640&lines=Full+Stack+Developer+%26+AI+Engineer;Shipped+an+AI+Agent+to+Production+in+6+Weeks;Node.js+%7C+NestJS+%7C+TypeScript+%7C+AWS;Tool+Calling+%C2%B7+MCP+%C2%B7+BullMQ" alt="Typing SVG" />
 
 </div>
 
@@ -26,7 +26,7 @@ const sachin = {
     education: "BCA from Saurashtra University",
 
     expertise: ["Backend Architecture", "AI Agents & Tool Calling", "Serverless on AWS"],
-    currentFocus: ["Production AI Agents", "MCP", "RAG Pipelines", "Event-Driven Systems"],
+    currentFocus: ["Production AI Agents", "MCP", "Human-in-the-Loop Approvals", "Event-Driven Systems"],
 
     funFact: "Took an AI agent from first commit to production in 6 weeks 🚀"
 };
@@ -69,7 +69,6 @@ const sachin = {
 ![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-191919?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG_Pipelines-0369a1?style=for-the-badge&logoColor=white)
 
 ### Tools & Infrastructure
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)

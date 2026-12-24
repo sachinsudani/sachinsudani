@@ -5,10 +5,10 @@ import { motion } from "framer-motion";
 const ease = [0.4, 0, 0.2, 1] as const;
 
 const TECH = [
+  "AI Agents", "Tool Calling", "Approval Flows", "Claude & AI SDK", "MCP", "Agent Skills", "Prompt Engineering",
   "Node.js", "NestJS", "Express", "TypeScript", "React", "Next.js", "React Native",
   "MongoDB", "PostgreSQL", "PostGIS", "Prisma", "Redis & BullMQ", "Docker", "AWS",
   "REST APIs", "Jest", "CI/CD",
-  "AI Agents", "Tool Calling", "Claude & AI SDK", "MCP", "LLM / RAG", "Prompt Engineering",
 ];
 
 const CREDS = ["AWS Summit 2025", "AWS Cloud Practitioner"];

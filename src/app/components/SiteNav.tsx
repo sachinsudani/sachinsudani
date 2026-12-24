@@ -8,7 +8,7 @@ import { useActiveSection } from "./Interactive";
 export default function SiteNav() {
   const { theme, toggleTheme } = useTheme();
   const [scrolled, setScrolled] = useState(false);
-  const active = useActiveSection(["experience", "projects", "work", "about", "contact"]);
+  const active = useActiveSection(["agent", "experience", "projects", "work", "about", "contact"]);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -73,6 +73,7 @@ export default function SiteNav() {
             className="nav-links-list"
           >
             {[
+              { label: "Agent", href: "#agent" },
               { label: "Experience", href: "#experience" },
               { label: "Projects", href: "#projects" },
               { label: "What I Do", href: "#work" },

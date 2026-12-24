@@ -1,3 +1,4 @@
+import AgentDemo from "./components/AgentDemo";
 import AboutSection from "./components/AboutSection";
 import ContactSection from "./components/ContactSection";
 import ExperienceSection from "./components/ExperienceSection";
@@ -30,6 +31,8 @@ export default function Home() {
       <SiteNav />
       <main>
         <HeroSection />
+        <Divider />
+        <AgentDemo />
         <Divider />
         <ExperienceSection />
         <Divider />

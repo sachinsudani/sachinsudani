@@ -8,6 +8,17 @@ const CARDS = [
   {
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" width="20" height="20">
+        <path d="M12 2a10 10 0 1 0 0 20A10 10 0 0 0 12 2z" />
+        <path d="M12 8v4l3 3" />
+      </svg>
+    ),
+    title: "AI Engineering",
+    desc: "Agent loops with tool calling, human approvals before any write, document-to-entry extraction, MCP servers and reusable skills. I test agents like backend code, with thousands of unit tests.",
+    featured: true,
+  },
+  {
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" width="20" height="20">
         <rect x="2" y="3" width="20" height="14" rx="2" />
         <path d="M8 21h8M12 17v4" />
       </svg>
@@ -35,16 +46,6 @@ const CARDS = [
     ),
     title: "DevOps & Cloud",
     desc: "Docker containerization, AWS infrastructure (ECS, AppRunner, Lambda, S3), CI/CD pipelines, and production incident response.",
-  },
-  {
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" width="20" height="20">
-        <path d="M12 2a10 10 0 1 0 0 20A10 10 0 0 0 12 2z" />
-        <path d="M12 8v4l3 3" />
-      </svg>
-    ),
-    title: "AI & LLM Engineering",
-    desc: "Shipping production AI agents: tool-calling loops, approval-gated writes, document extraction, MCP servers, and per-tenant cost metering, plus RAG and prompt engineering with Claude and GPT.",
   },
 ];
 
@@ -125,7 +126,7 @@ export default function WhatIDo() {
   );
 }
 
-function WIDCard({ card, index }: { card: (typeof CARDS)[0]; index: number }) {
+function WIDCard({ card, index }: { card: (typeof CARDS)[number]; index: number }) {
   return (
     <motion.div
       className="spot"
@@ -138,7 +139,7 @@ function WIDCard({ card, index }: { card: (typeof CARDS)[0]; index: number }) {
       style={{
         padding: "32px 28px",
         background: "var(--bg-elevated)",
-        border: "1px solid var(--border)",
+        border: card.featured ? "1.5px solid color-mix(in srgb, var(--accent) 55%, transparent)" : "1px solid var(--border)",
         borderRadius: "var(--radius)",
         position: "relative",
         overflow: "hidden",
@@ -154,7 +155,7 @@ function WIDCard({ card, index }: { card: (typeof CARDS)[0]; index: number }) {
       onMouseLeave={(e) => {
         const el = e.currentTarget as HTMLElement;
         el.style.boxShadow = "none";
-        el.style.borderColor = "var(--border)";
+        el.style.borderColor = card.featured ? "color-mix(in srgb, var(--accent) 55%, transparent)" : "var(--border)";
         const line = el.querySelector(".top-accent") as HTMLElement;
         if (line) line.style.transform = "scaleX(0)";
       }}
@@ -197,6 +198,26 @@ function WIDCard({ card, index }: { card: (typeof CARDS)[0]; index: number }) {
         {card.icon}
       </motion.div>
 
+      {card.featured && (
+        <span
+          style={{
+            position: "absolute",
+            top: 16,
+            right: 16,
+            fontFamily: "var(--font-mono)",
+            fontSize: 10,
+            letterSpacing: "0.1em",
+            textTransform: "uppercase",
+            fontWeight: 600,
+            color: "var(--accent)",
+            background: "var(--accent-light)",
+            padding: "3px 9px",
+            borderRadius: 999,
+          }}
+        >
+          Main focus
+        </span>
+      )}
       <h3
         style={{
           fontFamily: "var(--font-heading)",
