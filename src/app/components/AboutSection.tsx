@@ -5,10 +5,33 @@ import { motion } from "framer-motion";
 const ease = [0.4, 0, 0.2, 1] as const;
 
 const TECH = [
-  "AI Agents", "Tool Calling", "Approval Flows", "Claude & AI SDK", "MCP", "Agent Skills", "Prompt Engineering",
-  "Node.js", "NestJS", "Express", "TypeScript", "React", "Next.js", "React Native",
-  "MongoDB", "PostgreSQL", "PostGIS", "Prisma", "Redis & BullMQ", "Docker", "AWS",
-  "REST APIs", "Jest", "CI/CD",
+  "AI Agents",
+  "Tool Calling",
+  "Approval Flows",
+  "Claude & AI SDK",
+  "MCP",
+  "Agent Skills",
+  "Prompt Engineering",
+  "RAG (EduForge AI)",
+  "Embeddings",
+  "Pinecone",
+  "Node.js",
+  "NestJS",
+  "Express",
+  "TypeScript",
+  "React",
+  "Next.js",
+  "React Native",
+  "MongoDB",
+  "PostgreSQL",
+  "PostGIS",
+  "Prisma",
+  "Redis & BullMQ",
+  "Docker",
+  "AWS",
+  "REST APIs",
+  "Jest",
+  "CI/CD",
 ];
 
 const CREDS = ["AWS Summit 2025", "AWS Cloud Practitioner"];
@@ -16,10 +39,20 @@ const CREDS = ["AWS Summit 2025", "AWS Cloud Practitioner"];
 export default function AboutSection() {
   return (
     <section id="about" style={{ padding: "120px 0" }}>
-      <div style={{ maxWidth: "var(--max-width)", margin: "0 auto", padding: "0 40px" }}>
+      <div
+        style={{
+          maxWidth: "var(--max-width)",
+          margin: "0 auto",
+          padding: "0 40px",
+        }}
+      >
         <div
           className="sec-grid-responsive"
-          style={{ display: "grid", gridTemplateColumns: "0.38fr 1fr", gap: "72px" }}
+          style={{
+            display: "grid",
+            gridTemplateColumns: "0.38fr 1fr",
+            gap: "72px",
+          }}
         >
           {/* Left */}
           <div>
@@ -75,13 +108,20 @@ export default function AboutSection() {
               }}
             >
               I&apos;m a full stack developer and{" "}
-              <strong style={{ color: "var(--text)", fontWeight: 600 }}>AI engineer</strong>{" "}
+              <strong style={{ color: "var(--text)", fontWeight: 600 }}>
+                AI engineer
+              </strong>{" "}
               who builds production systems that scale. At{" "}
-              <strong style={{ color: "var(--text)", fontWeight: 600 }}>Xenett</strong>, I lead
-              backend development. I built{" "}
-              <strong style={{ color: "var(--text)", fontWeight: 600 }}>Xenett Brain</strong>, an AI
-              agent that reads and writes QuickBooks &amp; Xero books with an approval on every write,
-              and took it from first commit to production in six weeks.
+              <strong style={{ color: "var(--text)", fontWeight: 600 }}>
+                Xenett
+              </strong>
+              , I lead backend development. I built{" "}
+              <strong style={{ color: "var(--text)", fontWeight: 600 }}>
+                Xenett Brain
+              </strong>
+              , an AI agent that reads and writes QuickBooks &amp; Xero books
+              with an approval on every write, and took it from first commit to
+              production in six weeks.
             </p>
             <p
               style={{
@@ -91,10 +131,14 @@ export default function AboutSection() {
                 maxWidth: "580px",
               }}
             >
-              I also architected real-time email sync, hardened secrets and IAM on AWS, and keep shipping
-              new Brain capabilities every release. For a client I built{" "}
-              <strong style={{ color: "var(--text)", fontWeight: 600 }}>Tedavo</strong>, a map-based
-              marketplace for tradespeople, and I ship most of my work with AI coding agents.
+              I also architected real-time email sync, hardened secrets and IAM
+              on AWS, and keep shipping new Brain capabilities every release.
+              For a client I built{" "}
+              <strong style={{ color: "var(--text)", fontWeight: 600 }}>
+                Tedavo
+              </strong>
+              , a map-based marketplace for tradespeople, and I ship most of my
+              work with AI coding agents.
             </p>
 
             {/* Tech chips — staggered */}
@@ -102,15 +146,28 @@ export default function AboutSection() {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, margin: "-40px" }}
-              variants={{ visible: { transition: { staggerChildren: 0.04, delayChildren: 0.2 } } }}
-              style={{ display: "flex", flexWrap: "wrap", gap: "7px", marginTop: "28px" }}
+              variants={{
+                visible: {
+                  transition: { staggerChildren: 0.04, delayChildren: 0.2 },
+                },
+              }}
+              style={{
+                display: "flex",
+                flexWrap: "wrap",
+                gap: "7px",
+                marginTop: "28px",
+              }}
             >
               {TECH.map((t) => (
                 <motion.span
                   key={t}
                   variants={{
                     hidden: { opacity: 0, scale: 0.85 },
-                    visible: { opacity: 1, scale: 1, transition: { duration: 0.35, ease } },
+                    visible: {
+                      opacity: 1,
+                      scale: 1,
+                      transition: { duration: 0.35, ease },
+                    },
                   }}
                   style={{
                     padding: "5px 13px",
@@ -149,7 +206,12 @@ export default function AboutSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, ease, delay: 0.4 }}
-              style={{ display: "flex", gap: "10px", marginTop: "20px", flexWrap: "wrap" }}
+              style={{
+                display: "flex",
+                gap: "10px",
+                marginTop: "20px",
+                flexWrap: "wrap",
+              }}
             >
               {CREDS.map((c) => (
                 <span
@@ -184,7 +246,9 @@ export default function AboutSection() {
               }}
             >
               <span style={{ fontSize: "14px", fontWeight: 600 }}>BCA</span>
-              <span style={{ fontSize: "13px", color: "var(--text-secondary)" }}>
+              <span
+                style={{ fontSize: "13px", color: "var(--text-secondary)" }}
+              >
                 Saurashtra University
               </span>
               <span

@@ -17,12 +17,46 @@ const PROJECTS = [
       { val: "100%", label: "Writes Approval-Gated" },
       { val: "3,000+", label: "Unit Tests" },
     ],
-    tech: ["NestJS", "TypeScript", "Claude", "Vercel AI SDK", "BullMQ", "Redis", "MongoDB", "MCP", "ECS Fargate"],
+    tech: [
+      "NestJS",
+      "TypeScript",
+      "Claude",
+      "Vercel AI SDK",
+      "BullMQ",
+      "Redis",
+      "MongoDB",
+      "MCP",
+      "ECS Fargate",
+    ],
     link: { href: "https://www.xenett.com", label: "Part of Xenett" },
     image: "/projects/xenett-brain.png",
   },
   {
-    num: "02 — Enterprise SaaS",
+    num: "02 — Personal Project",
+    title: "EduForge AI",
+    desc: "A personal project: an AI tutor for video courses. Instructors upload subtitle files, students ask questions, and every answer comes from the course with the video timestamp it came from. If the course does not cover a question, the tutor says so. I built the RAG pipeline from scratch, without LangChain.",
+    metrics: [
+      { val: "Cited", label: "Every Answer, With Timestamp" },
+      { val: "Custom", label: "RAG Pipeline, No LangChain" },
+      { val: "~45s", label: "Overlapping Windows" },
+    ],
+    tech: [
+      "NestJS",
+      "Next.js 14",
+      "OpenAI",
+      "Pinecone",
+      "MongoDB",
+      "Bull",
+      "Redis",
+    ],
+    link: {
+      href: "https://github.com/sachinsudani/eduforge-ai",
+      label: "View code on GitHub",
+    },
+    image: "/projects/eduforge-ai.png",
+  },
+  {
+    num: "03 — Enterprise SaaS",
     title: "Xenett",
     desc: "Practice management platform automating accounting workflows. I lead backend: real-time email sync for Outlook & Gmail, a firm-wide trial balance report, secrets & IAM hardening on AWS, and a serverless zip-download API.",
     metrics: [
@@ -30,12 +64,21 @@ const PROJECTS = [
       { val: "Zero", label: "Mail Lost in Prod" },
       { val: "~80%", label: "Faster File Delivery" },
     ],
-    tech: ["Node.js", "TypeScript", "MongoDB", "AWS Lambda", "SQS", "GCP Pub/Sub", "SSM", "Archiver"],
+    tech: [
+      "Node.js",
+      "TypeScript",
+      "MongoDB",
+      "AWS Lambda",
+      "SQS",
+      "GCP Pub/Sub",
+      "SSM",
+      "Archiver",
+    ],
     link: { href: "https://www.xenett.com", label: "Visit Xenett" },
     image: "/projects/xenett.png",
   },
   {
-    num: "03 — Client Project",
+    num: "04 — Client Project",
     title: "Tedavo",
     desc: "A map-based, on-demand marketplace for verified tradespeople (karigars) in Ahmedabad, built end-to-end for a client: a NestJS API with WhatsApp-OTP sign-in, KYC, PostGIS discovery and a realtime booking lifecycle; an Expo mobile app and an Astro landing site in English, Gujarati and Hindi; and an Angular admin console.",
     metrics: [
@@ -43,12 +86,22 @@ const PROJECTS = [
       { val: "PostGIS", label: "Geo Discovery" },
       { val: "EN·GU·HI", label: "3 Languages" },
     ],
-    tech: ["NestJS", "Prisma", "PostgreSQL", "PostGIS", "Expo", "React Native", "Angular", "Astro", "Cloudflare"],
+    tech: [
+      "NestJS",
+      "Prisma",
+      "PostgreSQL",
+      "PostGIS",
+      "Expo",
+      "React Native",
+      "Angular",
+      "Astro",
+      "Cloudflare",
+    ],
     link: { href: "https://tedavo.in", label: "Visit Tedavo" },
     image: "/projects/tedavo.png",
   },
   {
-    num: "04 — Cloud Accounting",
+    num: "05 — Cloud Accounting",
     title: "Moniflo",
     desc: "Cloud-based accounting for small businesses. I managed production deployment, full sprint delivery, and implemented Stripe payment integrations on Docker-based infrastructure.",
     metrics: [
@@ -61,7 +114,7 @@ const PROJECTS = [
     image: "/projects/moniflo.png",
   },
   {
-    num: "05 — Community Platform",
+    num: "06 — Community Platform",
     title: "The Patidars",
     desc: "The world's first and largest online platform for the Patidar community — featuring real-time messaging, graph-based relationships, and push notifications at scale.",
     metrics: [
@@ -73,7 +126,7 @@ const PROJECTS = [
     image: "/projects/the-patidars.png",
   },
   {
-    num: "06 — Client Project",
+    num: "07 — Client Project",
     title: "JDPR & Co. LLP",
     desc: "End-to-end website for a chartered accountancy firm — built solo from design to deployment. Optimized for SEO, performance, and conversion with a clean editorial aesthetic.",
     metrics: [
@@ -81,12 +134,18 @@ const PROJECTS = [
       { val: "Live", label: "In Production" },
       { val: "SEO", label: "Optimized" },
     ],
-    tech: ["Next.js 14", "Tailwind CSS", "Framer Motion", "TypeScript", "Vercel"],
+    tech: [
+      "Next.js 14",
+      "Tailwind CSS",
+      "Framer Motion",
+      "TypeScript",
+      "Vercel",
+    ],
     link: { href: "https://jdprllp.com", label: "Visit JDPR" },
     image: "/projects/jdpr.png",
   },
   {
-    num: "07 — Full Stack",
+    num: "08 — Full Stack",
     title: "E-commerce Platform",
     desc: "A responsive e-commerce application with product browsing, cart management, and Stripe-powered checkout — built end-to-end with Node.js and MongoDB.",
     metrics: [
@@ -100,7 +159,14 @@ const PROJECTS = [
 ];
 
 const ExternalLinkIcon = () => (
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" width="14" height="14">
+  <svg
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2"
+    width="14"
+    height="14"
+  >
     <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
     <polyline points="15 3 21 3 21 9" />
     <line x1="10" y1="14" x2="21" y2="3" />
@@ -110,12 +176,21 @@ const ExternalLinkIcon = () => (
 export default function ProjectsSection() {
   return (
     <section id="projects" style={{ padding: "120px 0" }}>
-      <div style={{ maxWidth: "var(--max-width)", margin: "0 auto", padding: "0 40px" }}>
-
+      <div
+        style={{
+          maxWidth: "var(--max-width)",
+          margin: "0 auto",
+          padding: "0 40px",
+        }}
+      >
         {/* Header */}
         <div
           className="sec-grid-responsive"
-          style={{ display: "grid", gridTemplateColumns: "0.38fr 1fr", gap: "72px" }}
+          style={{
+            display: "grid",
+            gridTemplateColumns: "0.38fr 1fr",
+            gap: "72px",
+          }}
         >
           <div>
             <motion.div
@@ -165,14 +240,27 @@ export default function ProjectsSection() {
               alignSelf: "center",
             }}
           >
-            Production projects I&apos;ve built or led — with real impact metrics and technical depth.
+            Work projects, client work and a personal project, with the numbers
+            and tech behind each.
           </motion.p>
         </div>
 
         {/* Cards */}
-        <div style={{ display: "flex", flexDirection: "column", gap: "32px", marginTop: "64px" }}>
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            gap: "32px",
+            marginTop: "64px",
+          }}
+        >
           {PROJECTS.map((proj, i) => (
-            <ProjectCard key={proj.title} proj={proj} index={i} even={i % 2 === 1} />
+            <ProjectCard
+              key={proj.title}
+              proj={proj}
+              index={i}
+              even={i % 2 === 1}
+            />
           ))}
         </div>
       </div>
@@ -207,7 +295,10 @@ function ProjectCard({
         overflow: "hidden",
         transition: "box-shadow 0.35s, border-color 0.35s, transform 0.35s",
       }}
-      whileHover={{ y: -4, transition: { type: "spring", stiffness: 260, damping: 22 } }}
+      whileHover={{
+        y: -4,
+        transition: { type: "spring", stiffness: 260, damping: 22 },
+      }}
       onMouseEnter={(e) => {
         const el = e.currentTarget as HTMLElement;
         el.style.boxShadow = "var(--shadow-lg)";
@@ -317,12 +408,15 @@ const ProjectImage = forwardRef<HTMLDivElement, { proj: (typeof PROJECTS)[0] }>(
             alt={proj.title}
             fill
             sizes="(max-width: 900px) 100vw, 55vw"
-            style={{ objectFit: "cover", transition: "transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1)" }}
+            style={{
+              objectFit: "cover",
+              transition: "transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1)",
+            }}
           />
         </div>
       </div>
     );
-  }
+  },
 );
 
 function ProjectBody({ proj }: { proj: (typeof PROJECTS)[0] }) {
@@ -358,7 +452,12 @@ function ProjectBody({ proj }: { proj: (typeof PROJECTS)[0] }) {
         {proj.title}
       </div>
       <p
-        style={{ fontSize: "14px", color: "var(--text-secondary)", lineHeight: 1.7, marginBottom: "18px" }}
+        style={{
+          fontSize: "14px",
+          color: "var(--text-secondary)",
+          lineHeight: 1.7,
+          marginBottom: "18px",
+        }}
       >
         {proj.desc}
       </p>
@@ -413,7 +512,14 @@ function ProjectBody({ proj }: { proj: (typeof PROJECTS)[0] }) {
       </div>
 
       {/* Tech chips */}
-      <div style={{ display: "flex", flexWrap: "wrap", gap: "5px", marginBottom: "18px" }}>
+      <div
+        style={{
+          display: "flex",
+          flexWrap: "wrap",
+          gap: "5px",
+          marginBottom: "18px",
+        }}
+      >
         {proj.tech.map((t) => (
           <span
             key={t}

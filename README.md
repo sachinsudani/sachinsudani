@@ -26,7 +26,7 @@ const sachin = {
     education: "BCA from Saurashtra University",
 
     expertise: ["Backend Architecture", "AI Agents & Tool Calling", "Serverless on AWS"],
-    currentFocus: ["Production AI Agents", "MCP", "Human-in-the-Loop Approvals", "Event-Driven Systems"],
+    currentFocus: ["Production AI Agents", "MCP", "Human-in-the-Loop Approvals", "RAG Pipelines", "Event-Driven Systems"],
 
     funFact: "Took an AI agent from first commit to production in 6 weeks 🚀"
 };
@@ -37,6 +37,7 @@ const sachin = {
 - 🤖 Building **Xenett Brain** at [Xenett](https://www.xenett.com): an AI agent that reads and writes QuickBooks & Xero books for accounting firms, with every write approved by the user
 - 📬 Running real-time Outlook & Gmail email sync in production (Lambda, SQS FIFO, Pub/Sub) with zero mail lost
 - 🛠️ Building [Tedavo](https://tedavo.in) for a client: a map-based marketplace for verified tradespeople (NestJS, PostGIS, Expo, Angular)
+- 📚 **EduForge AI** (personal project): an AI tutor for video courses with a from-scratch RAG pipeline (embeddings, Pinecone, answers that cite lecture timestamps). [Code](https://github.com/sachinsudani/eduforge-ai)
 - ✨ Open to **Senior Full Stack / AI Engineer** roles and collaborations
 
 ---
@@ -69,6 +70,7 @@ const sachin = {
 ![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-191919?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG_Pipelines-0369a1?style=for-the-badge&logoColor=white)
 
 ### Tools & Infrastructure
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -133,6 +135,7 @@ const sachin = {
 
 [![Xenett Brain](https://img.shields.io/badge/Xenett_Brain-AI_Agent_in_Production-7c3aed?style=for-the-badge)](https://sachinsudani.vercel.app/#projects)
 [![Xenett](https://img.shields.io/badge/Xenett-Enterprise_SaaS-0369a1?style=for-the-badge)](https://www.xenett.com)
+[![EduForge AI](https://img.shields.io/badge/EduForge_AI-RAG_Tutor-059669?style=for-the-badge)](https://github.com/sachinsudani/eduforge-ai)
 [![Tedavo](https://img.shields.io/badge/Tedavo-Client_Project-f97316?style=for-the-badge)](https://tedavo.in)
 [![Moniflo](https://img.shields.io/badge/Moniflo-Deal_%26_Payments-38bdf8?style=for-the-badge)](https://en.moniflo.com)
 [![The Patidars](https://img.shields.io/badge/The_Patidars-Community_Platform-6366f1?style=for-the-badge)](https://thepatidars.org)

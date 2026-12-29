@@ -250,6 +250,21 @@ a {
 .agent-chat { border-right: 1px solid var(--border); }
 .agent-flow { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
 .agent-flow-card { position: relative; }
+.agent-flow-7 { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.demo-switch {
+  display: flex; gap: 4px; width: fit-content; max-width: 100%; margin: 0 auto 30px; padding: 4px;
+  border: 1px solid var(--border); border-radius: 999px; background: var(--bg-subtle);
+}
+.demo-switch > button {
+  cursor: pointer; border: 0; border-radius: 999px; padding: 10px 22px; background: transparent;
+  color: var(--text-secondary); font-family: var(--font-body); font-size: 14px; font-weight: 700;
+}
+.demo-switch > button[aria-selected="true"] { background: var(--gradient); color: var(--on-accent); }
+.edu-cite {
+  cursor: pointer; font-family: var(--font-mono); font-size: 11px; font-weight: 700; line-height: 1.4;
+  padding: 1px 7px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  background: var(--accent-light); color: var(--accent); vertical-align: 1px;
+}
 .agent-flow-arrow::before {
   content: "\2192"; position: absolute; right: -11px; top: 50%; margin-top: -9px; z-index: 3;
   font-family: var(--font-mono); font-size: 13px; line-height: 1; color: var(--accent);
@@ -261,12 +276,14 @@ a {
   .agent-chat { border-right: 0; border-bottom: 1px solid var(--border); }
   .agent-flow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .agent-flow-arrow::before { display: none; }
+  .agent-flow-7 > :last-child { grid-column: 1 / -1; }
 }
 @media (max-width: 540px) {
   .agent-wrap { padding: 0 16px !important; }
   .agent-tabs > button { flex: 1 1 100%; }
   .agent-flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .agent-stats { gap: 14px !important; }
+  .demo-switch { flex-direction: column; width: 100%; border-radius: 18px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .agent-spin { animation: none; }

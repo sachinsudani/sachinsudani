@@ -7,18 +7,32 @@ const ease = [0.4, 0, 0.2, 1] as const;
 const CARDS = [
   {
     icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" width="20" height="20">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        width="20"
+        height="20"
+      >
         <path d="M12 2a10 10 0 1 0 0 20A10 10 0 0 0 12 2z" />
         <path d="M12 8v4l3 3" />
       </svg>
     ),
     title: "AI Engineering",
-    desc: "Agent loops with tool calling, human approvals before any write, document-to-entry extraction, MCP servers and reusable skills. I test agents like backend code, with thousands of unit tests.",
+    desc: "Agent loops with tool calling, human approvals before any write, document-to-entry extraction, MCP servers and reusable skills. I test agents like backend code, with thousands of unit tests. In EduForge AI, a personal project, I built RAG with embeddings, Pinecone and cited answers.",
     featured: true,
   },
   {
     icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" width="20" height="20">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        width="20"
+        height="20"
+      >
         <rect x="2" y="3" width="20" height="14" rx="2" />
         <path d="M8 21h8M12 17v4" />
       </svg>
@@ -28,7 +42,14 @@ const CARDS = [
   },
   {
     icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" width="20" height="20">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        width="20"
+        height="20"
+      >
         <path d="M12 2L2 7l10 5 10-5-10-5z" />
         <path d="M2 17l10 5 10-5" />
         <path d="M2 12l10 5 10-5" />
@@ -39,7 +60,14 @@ const CARDS = [
   },
   {
     icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" width="20" height="20">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        width="20"
+        height="20"
+      >
         <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" />
         <line x1="4" y1="22" x2="4" y2="15" />
       </svg>
@@ -62,12 +90,21 @@ const cardVariants = {
 export default function WhatIDo() {
   return (
     <section id="work" style={{ padding: "120px 0" }}>
-      <div style={{ maxWidth: "var(--max-width)", margin: "0 auto", padding: "0 40px" }}>
-
+      <div
+        style={{
+          maxWidth: "var(--max-width)",
+          margin: "0 auto",
+          padding: "0 40px",
+        }}
+      >
         {/* Section header */}
         <div
           className="sec-grid-responsive"
-          style={{ display: "grid", gridTemplateColumns: "0.38fr 1fr", gap: "72px" }}
+          style={{
+            display: "grid",
+            gridTemplateColumns: "0.38fr 1fr",
+            gap: "72px",
+          }}
         >
           <div>
             <motion.div
@@ -126,7 +163,13 @@ export default function WhatIDo() {
   );
 }
 
-function WIDCard({ card, index }: { card: (typeof CARDS)[number]; index: number }) {
+function WIDCard({
+  card,
+  index,
+}: {
+  card: (typeof CARDS)[number];
+  index: number;
+}) {
   return (
     <motion.div
       className="spot"
@@ -135,11 +178,16 @@ function WIDCard({ card, index }: { card: (typeof CARDS)[number]; index: number 
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, margin: "-40px" }}
-      whileHover={{ y: -3, transition: { type: "spring", stiffness: 300, damping: 20 } }}
+      whileHover={{
+        y: -3,
+        transition: { type: "spring", stiffness: 300, damping: 20 },
+      }}
       style={{
         padding: "32px 28px",
         background: "var(--bg-elevated)",
-        border: card.featured ? "1.5px solid color-mix(in srgb, var(--accent) 55%, transparent)" : "1px solid var(--border)",
+        border: card.featured
+          ? "1.5px solid color-mix(in srgb, var(--accent) 55%, transparent)"
+          : "1px solid var(--border)",
         borderRadius: "var(--radius)",
         position: "relative",
         overflow: "hidden",
@@ -155,7 +203,9 @@ function WIDCard({ card, index }: { card: (typeof CARDS)[number]; index: number 
       onMouseLeave={(e) => {
         const el = e.currentTarget as HTMLElement;
         el.style.boxShadow = "none";
-        el.style.borderColor = card.featured ? "color-mix(in srgb, var(--accent) 55%, transparent)" : "var(--border)";
+        el.style.borderColor = card.featured
+          ? "color-mix(in srgb, var(--accent) 55%, transparent)"
+          : "var(--border)";
         const line = el.querySelector(".top-accent") as HTMLElement;
         if (line) line.style.transform = "scaleX(0)";
       }}
@@ -188,7 +238,8 @@ function WIDCard({ card, index }: { card: (typeof CARDS)[number]; index: number 
           borderRadius: "11px",
           background: "var(--gradient)",
           color: "var(--on-accent)",
-          boxShadow: "0 4px 14px color-mix(in srgb, var(--accent) 25%, transparent)",
+          boxShadow:
+            "0 4px 14px color-mix(in srgb, var(--accent) 25%, transparent)",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
@@ -229,7 +280,13 @@ function WIDCard({ card, index }: { card: (typeof CARDS)[number]; index: number 
       >
         {card.title}
       </h3>
-      <p style={{ fontSize: "14px", color: "var(--text-secondary)", lineHeight: 1.65 }}>
+      <p
+        style={{
+          fontSize: "14px",
+          color: "var(--text-secondary)",
+          lineHeight: 1.65,
+        }}
+      >
         {card.desc}
       </p>
     </motion.div>

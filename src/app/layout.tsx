@@ -32,6 +32,7 @@ export const metadata: Metadata = {
     "AI Engineer",
     "LLM",
     "AI Agents",
+    "RAG",
     "NestJS",
     "MCP",
     "Node.js",
@@ -61,10 +62,14 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://sachinsudani.vercel.app"),
 };
 
-export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
+export default function RootLayout({
+  children,
+}: Readonly<{ children: ReactNode }>) {
   return (
     <html lang="en" data-theme="light">
-      <body className={`${spaceGrotesk.variable} ${manrope.variable} ${jetbrainsMono.variable}`}>
+      <body
+        className={`${spaceGrotesk.variable} ${manrope.variable} ${jetbrainsMono.variable}`}
+      >
         <ThemeProvider>{children}</ThemeProvider>
         <SpeedInsights />
       </body>
